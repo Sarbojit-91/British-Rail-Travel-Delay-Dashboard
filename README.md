@@ -1,3 +1,5 @@
+<img width="1855" height="717" alt="British Rail Travel   Delay Dashboard" src="https://github.com/user-attachments/assets/c2d11e9c-a4ac-4742-98e7-8ee9c9811a80" />
+
 British Rail Travel & Delay Dashboard
 
 🚆 Excited to Share My Second Excel Dashboard! 🚆
